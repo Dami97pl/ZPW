@@ -7,7 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Schronisko Łapa - adoptuj przyjaciela</title>
     <style>
-        
+        #carouselExampleAutoplaying img {
+            height: 400px;
+        }
     </style>
     <script>
        $(function(){
@@ -16,56 +18,90 @@
     </script>
 </head>
 <body>
-    
-    <header class="bg-dark text-white py-4">
-        <div class="container">
+    <!-- blok1 -->
+    <div class="container-fluid">
+        <div class="row bg-dark text-white py-3">
             <h1>Schronisko „Łapa”</h1>
             <p>Każde zwierzę zasługuje na dom.</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#">Strona Główna</a></li>
+                    <li class="breadcrumb-item"><a href="#">Adopcja</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Zwierzęta do adopcji</li>
+                </ol>
+            </nav>
         </div>
-        <nav aria-label="breadcrumb">
-            <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a href="#">Strona Główna</a></li>
-                <li class="breadcrumb-item"><a href="#">Adopcja</a></li>
-                <li class="breadcrumb-item active" aria-current="page">Zwierzęta do adopcji</li>
-            </ol>
-        </nav>
-    </header>
-
-    <div class="">
+    
+        <!-- blok2 -->
         <div class="alert alert-warning alert-dismissible" role="alert">
-            <button type="button" class="btn-close" aria-label="Close"></button>
+            Uwaga! W dniach 24-26 grudnia schronisko jest nieczynne. Zapraszamy od 27 grudnia.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
         </div>
-    </div>
 
-    <main class="">
-        <div id="carouselExample" class="carousel slide">
+        <!-- blok3 -->
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="..." class="d-block w-100" alt="...">
+                    <img src="zdj1.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h5>Adoptuj, nie kupuj</h5>
+                        <p>W schronisku czeka na Ciebie ponad 80 zwierząt</p>
+                    </div>
                 </div>
                 <div class="carousel-item">
-                    <img src="..." class="d-block w-100" alt="...">
+                    <img src="zdj2.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h5>Dzień otwrty</h5>
+                        <p>Odwiedź nas w kazda sobote</p>
+                    </div>
                 </div>
                 <div class="carousel-item">
-                    <img src="..." class="d-block w-100" alt="...">
+                    <img src="Zrzut ekranu 2026-11-26 132505.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h5>Potrzebujemy wolontariuszy</h5>
+                        <p>Spacery z psami</p>
+                    </div>
                 </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Previous</span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
             </button>
         </div>
-    </main>
+
+        <!-- blok4 -->
+        <div class="col-12 col-lg-8">
+            <h2>Czekają na dom</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        This is some text within a card body.
+                    </div>
+                </div>
+                <div class="card h-100">
+                    <div class="card-body">
+                        This is some text within a card body.
+                    </div>
+                </div>
+                <div class="card h-100">
+                    <div class="card-body">
+                        This is some text within a card body.
+                    </div>
+                </div>
+            </div>
+        </div>
 
 
-    <footer class="">
-
-    </footer>
-
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
