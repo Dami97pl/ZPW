@@ -1,0 +1,16 @@
+npm -v
+node -v
+
+npm create vite@latest aplikacja --template react
+y
+Framework: React
+Variant: Javascript
+Linter: ESLint
+Vite DevTools: Yes
+Install with npm and start now: Yes
+
+
+
+npm install
+cd aplikacja
+npm run dev
